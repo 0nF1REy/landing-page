@@ -1,10 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Righteous&family=Sarala:wght@400;700&display=swap');
-
-@font-face {
-    font-family: Fenix;
-    src: url('../assets/fonts/Fenix-Regular.ttf');
-}
-
 body {
     font-family: 'Fenix', sans-serif;
     font-size: 100%;
@@ -35,6 +28,15 @@ body {
     height: 72px;
 }
 
+#title {
+    background: linear-gradient(171.8deg, rgba(5, 111, 146, 0.405) 13.5%, rgba(6, 57, 84, 0.446) 78.6%);
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+#title:hover {
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.5), -2px -2px 6px rgba(255, 255, 255, 0.2);
+}
+
 .cabecalho nav {
     display: flex;
     gap: 32px;
@@ -44,10 +46,16 @@ body {
     color: #2f2325;
 }
 
+.cabecalho li {
+    display: inline-block;
+    padding: 10px;
+}
+
 .cabecalho a {
-    color: #000000;
+    color: #fff2e7;
     transition: all 0.3s ease;
 }
+
 
 .cabecalho a:hover {
     color: #fff2e7;
@@ -57,6 +65,12 @@ body {
     transition: all 0.3s ease;
     background-color: #181a1b;
     transition: background-color 0.3s ease;
+}
+
+#login {
+    border: 2px solid #181a1b;
+    padding: 10px;
+    border-radius: 20px;
 }
 
 
@@ -112,7 +126,7 @@ button {
 }
 
 .conteudo-secundario h3 {
-    border-top: 0.4px solid #fff2e7;
+    border-top: 0.4px solid #afeeee;
     padding-top: 48px;
     font-family: "Righteous", cursive;
     font-weight: 400;
@@ -130,11 +144,67 @@ button {
 
 .rodape {
     padding: 32px;
-    border-top: 0.4px solid #fff2e7;
+    border-top: 0.4px solid #afeeee;
 }
 
 .rodape img {
     height: 48px;
     display: block;
     margin: 0 auto;
+}
+
+.conteudo-terciario {
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    padding-left: 20px;
+}
+
+.conteudo-terciario h2 {
+    font-family: "Sarala", sans-serif;
+    font-weight: 400;
+    font-size: 56px;
+    color: #ecd6c4;
+    line-height: 50px;
+
+}
+
+.conteudo-terciario span {
+    color: #181a1b;
+}
+
+.conteudo-terciario p {
+   margin-top: 30px;
+    line-height: 20px;
+    max-width: 500px;
+    font-family: "Sarala", sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+}
+
+form [type="submit"] {
+    height: 50px;
+    width: 50%;
+    background-color: #005716;
+    color: #fff2e7;
+    font-weight: bold;
+}
+
+form [type="submit"]:hover {
+    cursor: pointer;
+    background-color: #06972ac7;
+
+}
+
+input {
+    margin-top: 20px;
+    height: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    font-size: 15px;
 }
