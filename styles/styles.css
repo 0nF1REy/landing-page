@@ -46,17 +46,17 @@ body {
 
 .cabecalho a {
     color: #000000;
-    transition: all 0.3s ease; 
+    transition: all 0.3s ease;
 }
 
 .cabecalho a:hover {
     color: #fff2e7;
-    box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.25); 
-    border-radius: 20px; 
-    padding: 5px; 
-    transition: all 0.3s ease; 
-    background-color: #181a1b; 
-    transition: background-color 0.3s ease; 
+    box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    padding: 5px;
+    transition: all 0.3s ease;
+    background-color: #181a1b;
+    transition: background-color 0.3s ease;
 }
 
 
