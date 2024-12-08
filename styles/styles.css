@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Righteous&family=Sarala:wght@400;700&display=swap');
+
+@font-face {
+    font-family: Fenix;
+    src: url('../assets/fonts/Fenix-Regular.ttf');
+}
+
+body {
+    font-family: 'Fenix', sans-serif;
+    font-size: 100%;
+    background: linear-gradient(171.8deg, rgb(5, 111, 146) 13.5%, rgb(6, 57, 84) 78.6%);
+    min-height: 100vh;
+    touch-action: auto;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font: inherit;
+    text-decoration: none;
+    vertical-align: baseline;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 24px;
+}
+
+.cabecalho img {
+    height: 72px;
+}
+
+.cabecalho nav {
+    display: flex;
+    gap: 32px;
+    font-family: "Hedvig Letters Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #2f2325;
+}
+
+.cabecalho a {
+    color: #000000;
+    transition: all 0.3s ease; 
+}
+
+.cabecalho a:hover {
+    color: #fff2e7;
+    box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.25); 
+    border-radius: 20px; 
+    padding: 5px; 
+    transition: all 0.3s ease; 
+    background-color: #181a1b; 
+    transition: background-color 0.3s ease; 
+}
+
+
+.conteudo {
+    border-top: 0.4px solid #afeeee;
+    margin-bottom: 48px;
+}
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: 20px;
+}
+
+.conteudo-principal h1,
+h2,
+button {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.conteudo-principal h1 {
+    font-family: "Righteous", cursive;
+    font-weight: 400;
+    font-size: 64px;
+    color: #fff2e7;
+}
+
+.conteudo-principal h2 {
+    font-family: "Sarala", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #ecd6c4;
+}
+
+.conteudo-principal button:hover {
+    background-color: rgba(236, 214, 196, 0.53);
+}
+
+.conteudo-principal img {
+    height: 430px;
+}
+
+.conteudo-secundario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.conteudo-secundario h3 {
+    border-top: 0.4px solid #fff2e7;
+    padding-top: 48px;
+    font-family: "Righteous", cursive;
+    font-weight: 400;
+    font-size: 24px;
+    color: fff2e7;
+    margin-bottom: 16px;
+}
+
+.conteudo-secundario li {
+    font-family: "Sarala", sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    color: #ecd6c4;
+}
+
+.rodape {
+    padding: 32px;
+    border-top: 0.4px solid #fff2e7;
+}
+
+.rodape img {
+    height: 48px;
+    display: block;
+    margin: 0 auto;
+}
