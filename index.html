@@ -2,21 +2,33 @@
 <html lang="pt-br">
 
 <head>
+  <title>MERCHBAR | Music, Alternative Clothing</title>
+  <!-- ===== META ===== -->
   <meta charset="UTF-8">
   <meta name="Author" content="Alan Ryan da Silva Domingues">
   <meta name="description" content="Esta página foi criada para estudar html,lista,grid layout">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ===== CSS ===== -->
   <link rel="stylesheet" href="./styles/styles.css">
   <link rel="stylesheet" href="./styles/media.css">
   <link rel="stylesheet" href="./styles/fonts.css">
-  <title>Home</title>
+  <link rel="stylesheet" href="./styles/icons.css">
+  <!-- ===== FONT AWESOME ICONS ===== -->
+  <link rel="stylesheet" href="./assets/icons/fontawesome/css/fontawesome.min.css" />
+  <link rel="stylesheet" href="./assets/icons/fontawesome/css/brands.min.css" />
+  <link rel="stylesheet" href="./assets/icons/fontawesome/css/solid.min.css" />
+  <!---------------------------------------->
+  <script src="./scripts/newsletter-custom-form.js" defer></script>
+  <script src="./scripts/scroll-top-button.js" defer></script>
+  <link rel="icon" href="./assets/favicon/favicon.ico">
   <!--[if lt IE 9]>
       <script src="https://rawgit.com/aFarkas/html5shiv/gh-pages/dist/html5shiv.min.js"></script>
-    <![endif]-->
+  <![endif]-->
 </head>
 
 <body>
   <!-- ===== CONTEÚDO ===== -->
+  <button id="scrollTopButton" class="hidden"><i class="bi bi-arrow-up"></i></button>
   <header class="cabecalho">
     <div id="title">
       <img src="./assets/img/merchbar_logo.jpeg" alt="logo merchbar" />
@@ -24,7 +36,7 @@
     </div>
     <nav>
       <ul>
-        <li><a href="https://www.merchbar.com/account/likes" target="_blank">Favoritos</a></li>      
+        <li><a href="https://www.merchbar.com/account/likes" target="_blank">Favoritos</a></li>
         <li><a href="#">Carrinho</a></li>
         <li><a id="login" href="#">Login</a></li>
       </ul>
@@ -49,12 +61,15 @@
     <section class="conteudo-terciario">
       <aside>
         <h2><span>Inscreva-se agora</span></h2>
-        <h2>na Newslatter</h2>
+        <h2 style="text-decoration: underline;">na Newsletter</h2>
         <p>
-          Gostaria de ser o primeiro a saber de novidades, descontos e promoções exclusivas? Você está no lugar certo! Com a newsletter merchbar, você receberá regularmente todas as informações importantes diretamente em sua caixa de entrada.
+          Gostaria de ser o primeiro a saber de novidades, descontos e promoções exclusivas? Você está no lugar certo!
+          Com a newsletter merchbar, você receberá regularmente todas as informações importantes diretamente em sua
+          caixa de entrada.
         </p>
-        <form>
-          <input type="text" placeholder="Nome">
+        <div id="mensagem"></div>
+        <form id="formNewsletter">
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
           <input type="email" placeholder="E-mail">
           <input type="submit" value="Enviar >">
         </form>
