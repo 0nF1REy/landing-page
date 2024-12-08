@@ -7,6 +7,8 @@
   <meta name="description" content="Esta página foi criada para estudar html,lista,grid layout">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="stylesheet" href="./styles/media.css">
+  <link rel="stylesheet" href="./styles/fonts.css">
   <title>Home</title>
   <!--[if lt IE 9]>
       <script src="https://rawgit.com/aFarkas/html5shiv/gh-pages/dist/html5shiv.min.js"></script>
@@ -16,12 +18,16 @@
 <body>
   <!-- ===== CONTEÚDO ===== -->
   <header class="cabecalho">
-    <img src="./assets/img/merchbar_logo.jpeg" alt="logo merchbar" />
-    <img src="./assets/img/merchbar-letra.png" alt="merchbar" />
+    <div id="title">
+      <img src="./assets/img/merchbar_logo.jpeg" alt="logo merchbar" />
+      <img src="./assets/img/merchbar-letra.png" alt="merchbar" />
+    </div>
     <nav>
-      <a href="https://www.merchbar.com/account/likes" target="_blank">Favoritos</a>
-      <a href="#">Login</a>
-      <a href="#">Carrinho</a>
+      <ul>
+        <li><a href="https://www.merchbar.com/account/likes" target="_blank">Favoritos</a></li>      
+        <li><a href="#">Carrinho</a></li>
+        <li><a id="login" href="#">Login</a></li>
+      </ul>
     </nav>
   </header>
   <main class="conteudo">
@@ -39,6 +45,23 @@
         <li>Exalta a distinção da sua beleza</li>
         <li>Enaltece a elegância da sua essência</li>
       </ol>
+    </section>
+    <section class="conteudo-terciario">
+      <aside>
+        <h2><span>Inscreva-se agora</span></h2>
+        <h2>na Newslatter</h2>
+        <p>
+          Gostaria de ser o primeiro a saber de novidades, descontos e promoções exclusivas? Você está no lugar certo! Com a newsletter merchbar, você receberá regularmente todas as informações importantes diretamente em sua caixa de entrada.
+        </p>
+        <form>
+          <input type="text" placeholder="Nome">
+          <input type="email" placeholder="E-mail">
+          <input type="submit" value="Enviar >">
+        </form>
+      </aside>
+      <article>
+        <img src="./assets/img/newsletter-illustration.png" alt="Newsletter Illustration">
+      </article>
     </section>
   </main>
   <!-- ===== RODAPÉ ===== -->
