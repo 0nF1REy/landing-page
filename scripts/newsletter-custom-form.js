@@ -1,3 +1,5 @@
+"use strict";
+
 document.addEventListener('DOMContentLoaded', () => {
     const form = document.getElementById('formNewsletter');
     const mensagem = document.getElementById('mensagem');

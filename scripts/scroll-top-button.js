@@ -1,3 +1,5 @@
+"use strict";
+
 window.addEventListener('scroll', function() {
     const scrollTopButton = document.getElementById('scrollTopButton');
     if (window.scrollY > 200) {
