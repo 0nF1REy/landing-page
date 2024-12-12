@@ -163,6 +163,7 @@ button {
     text-align: center;
     display: flex;
     flex-direction: column;
+    color: var(--sub-title-color);
 }
 
 .rodape img {
@@ -339,7 +340,7 @@ main {
 }
 
 #oferece-1 {
-    background-image: url(../assets/img/rapaz-v.jpeg);
+    background-image: url(../assets/img/produto-qualidade-3.jpg);
 }
 
 #oferece-2 {
@@ -476,16 +477,19 @@ main {
 /* Footer */
 #footer {
     text-align: center;
-    color: var(--sub-title-color);
     height: 250px;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
+#footer p {
+    color: var(--sub-title-color);
+}
 
 #footer h3 {
     font-size: 1.8em;
     margin-bottom: .5em;
+    color: var(--title-color);
 }
 
 #footer p:nth-child(2) {
