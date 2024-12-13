@@ -254,11 +254,62 @@ input {
 }
 
 .conteudo-terciario aside {
-    background-color: #1d1d1d;
+    background-color: #1d2b3a;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inputBox {
+    position: relative;
+    width: 250px;
+}
+
+.inputBox input {
+    width: 100%;
+    padding: 10px;
+    background: var(--title-color);
+    outline: none;
+    color: #6E6E6E;
+    transition: 0.5s;
+    height: 30px;
+}
+
+.inputBox span {
+    position: absolute;
+    left: 0;
+    padding: 25px;
+    padding-left: 15px;
+    pointer-events: none;
+    color: #6E6E6E;
+    text-transform: uppercase 0.5s;
+    transition: 0.5s;
+
+}
+
+.inputBox input:valid~span,
+.inputBox input:focus~span {
+    color: #00dfc4;
+    transform: translateX(10px) translateY(15px);
+    font-size: 0.65em;
+    padding: 0 10px;
+    background: #000000b6;
+    border-left: 1px solid #00dfc4;
+    border-right: 1px solid #00dfc4;
+    letter-spacing: 0.2em;
+}
+
+.inputBox:nth-child(2) input:valid~span,
+.inputBox:nth-child(2) input:focus~span {
+    background: #00dfc4b6;
+    color: #1d2b3a;
+    border-radius: 2px;
+}
+
+.inputBox input:valid,
+.inputBox input:focus {
+    border: 1px solid #00dfc4;
 }
 
 .conteudo-terciario aside:hover {
@@ -482,6 +533,7 @@ main {
     flex-direction: column;
     justify-content: center;
 }
+
 #footer p {
     color: var(--sub-title-color);
 }
